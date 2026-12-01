@@ -1,5 +1,5 @@
 {
-  title: 'Machine of the City',
+  title: 'Machine of the City || DEMO',
   credit: 'Jana & Jan',
   groups: 4,
   events: [
@@ -99,4 +99,5 @@
     { at: '8:00', groups: 'all', stop: 'jammar132/MOC-01-street', fade: 12 },
   ],
   end: '8:16'
-}
+  }
+];

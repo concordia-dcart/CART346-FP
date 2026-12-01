@@ -24,7 +24,7 @@ if (params.get('room') !== room) {
 const T = topics(room);
 
 const performerURL = (() => {
-  const u = new URL('./', location.href);
+  const u = new URL('./index.html', location.href);
   u.searchParams.set('room', room);
   if (params.get('broker')) u.searchParams.set('broker', params.get('broker'));
   return u.toString();
@@ -164,8 +164,11 @@ async function loadGroup(slug) {
   status.textContent = 'Loading…';
   status.classList.remove('bad');
   try {
-    const { base, score } = await loadPiece(groupLink(slug));
-    setScore(score, -1, base, groupLink(slug));
+    const rel = groupLink(slug);
+    const { score } = await loadPiece(rel);
+    // Keep S.source relative so local simulator tabs fetch from localhost
+    // while phones on a tunnel or GitHub Pages fetch from their own origin.
+    setScore(score, -1, rel, rel);
     status.textContent = `Loaded “${comp.title}” from groups/${slug}/`;
   } catch (e) {
     status.textContent = `groups/${slug}: ${e.message}`;

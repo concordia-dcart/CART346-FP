@@ -121,5 +121,5 @@
         { "at": "7:48", "groups": "all", "stop": "MOC05", "fade": 16 },
         { "at": "8:00", "groups": "all", "stop": "MOC01", "fade": 12 },
       ],
-      end: "8:16"
+      "end": "8:16"
     }

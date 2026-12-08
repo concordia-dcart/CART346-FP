@@ -1,5 +1,15 @@
 ## Planning Score & Sound
 <!-- http://192.168.0.24:8080/groups/Non-existent-speech/score.json -->
+<!-- 
+{
+      "path": "non-existent-speech",
+      "title": "BeyondWords",
+    "group": "Swagulicious",
+    "theme": "A language no one speaks",
+    "members": ["Simon Medalssy", "Ash Oest O'Leary", "Sama Hojabri"],
+      "example": false
+    },
+ -->
 ### Assigment
 1. Your sound world <br>
 Discuss your theme: what sounds does it suggest?<br>

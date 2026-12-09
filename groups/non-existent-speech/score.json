@@ -1,20 +1,1026 @@
 {
-  "title": "Title of the piece",
-  "group": "Group name",
-  "theme": "Theme of the piece",
-  "members": ["First Last", "First Last", "First Last"],
-  "credit": "All sounds recorded by the group.",
-  "groups": 3,
-  "sounds": {
-    "drone": "audio/drone.mp3",
-    "rain": "audio/rain.mp3"
-  },
-  "events": [
-    { "at": "0:00", "groups": "AB", "play": "drone", "ratio": 1.002, "fade": 10 },
-    { "at": "0:30", "spread": 1.004, "glide": 30 },
-    { "at": "1:00", "groups": "C", "play": "rain", "ratio": 1.01, "fade": 20, "level": 0.7 },
-    { "at": "2:00", "ratio": 1.0, "glide": 30 },
-    { "at": "2:40", "stop": "all", "fade": 20 }
+  "title": "BeyondWords",
+  "group": "Swagulicious",
+  "theme": "A language no one speaks",
+  "members": [
+    "Simon Medalssy",
+    "Ash Oest O'Leary",
+    "Sama Hojabri"
   ],
-  "end": "3:00"
+  "credit": "All sounds recorded by Ash or Sama.",
+  "groups": 5,
+  "sounds": {
+    "phone": "audio/C10-S01-telephoneSynth.wav",
+    "yo": "audio/YoGoblin.wav",
+    "singing-1": "audio/C10-S05-Sing1-.wav",
+    "singing-2": "audio/C10-S05-Sing2-.wav",
+    "singing-3": "audio/C10-S05-Sing3-.wav",
+    "singing-4": "audio/C10-S05-Sing4-.wav",
+    "whisper": "audio/C10-S03-Whisper.wav",
+    "TextureNoise": "audio/TelephoneRecPedals-TextureSound.mp3",
+    "TextureGlitch": "audio/TelephoneRecPedals-Glitch.wav",
+    "TRP-BipBip": "audio/TelephoneRecPedals-BipBip.wav",
+    "TRP-all": "audio/TelephoneRecPedals-SWAG.mp3",
+    "TRP-mid": "audio/TelephoneRecPedals-1.27.5MiddleSwag.mp3",
+    "TRP-end": "audio/TelephoneRecPedals-EndSwag.mp3",
+    "TomyJoSpeak": "audio/TelephoneRecPedals-TomyJo.mp3",
+    "Otamatone-M": "audio/Otamatone-MidR.Discussion.wav",
+    "Otamatone-L": "audio/Otamatone-LowR.Discussion.wav",
+    "Otamatone-Waa": "audio/Otamatone-PoeticWhining.wav",
+    "Otamatone-S": "audio/Otamatone-HighSlowingSqueak.wav",
+    "Otamatone-yay": "audio/Otamatone-FavSound.wav",
+    "Whistle-L": "audio/C10-S04-SiffleLonger.wav",
+    "Whistle-B": "audio/C10-S04-SiffleBird.wav",
+    "RChants-E": "audio/RChants-Edited.mp3",
+    "RChants-S": "audio/RChants-ShortSequence.mp3",
+    "RoboWants2Move": "audio/256362__jagadamba__robotic-vocal-saying-i-want-to-move-v3.wav",
+    "BebeSound": "audio/416676__funwithsound__baby-gibberish-3.wav",
+    "clicks": "audio/Clicks.wav"
+  },
+  "effects": {
+    "ABCDE": [
+      {
+        "type": "reverb",
+        "decay": 3.5,
+        "preDelay": 0.02,
+        "mix": 0
+      }
+    ]
+  },
+  "effectEvents": [
+    {
+      "at": "6:00",
+      "groups": "ABCDE",
+      "set": "reverb.mix",
+      "to": 0.18,
+      "glide": 2
+    },
+    {
+      "at": "11:00",
+      "groups": "ABCDE",
+      "set": "reverb.mix",
+      "to": 0,
+      "glide": 5
+    }
+  ],
+  "events": [
+    {
+      "at": "0:00",
+      "groups": "B",
+      "play": "whisper",
+      "ratio": 0.9,
+      "fade": 5,
+      "level": 0.3
+    },
+    {
+      "at": "0:02",
+      "groups": "C",
+      "play": "whisper",
+      "ratio": 0.5,
+      "fade": 10,
+      "level": 0.15
+    },
+    {
+      "at": "0:07",
+      "groups": "A",
+      "play": "TextureNoise",
+      "fade": 7,
+      "level": 0.6,
+      "loop": false
+    },
+    {
+      "at": "0:08",
+      "groups": "D",
+      "play": "BebeSound",
+      "ratio": 1,
+      "fade": 6,
+      "level": 0.8,
+      "loop": false
+    },
+    {
+      "at": "0:10",
+      "groups": "E",
+      "play": "whisper",
+      "fade": 5,
+      "level": 0.25
+    },
+    {
+      "at": "0:10",
+      "groups": "B",
+      "play": "Whistle-L",
+      "fade": 10,
+      "level": 0.4
+    },
+    {
+      "at": "0:20",
+      "groups": "C",
+      "stop": "whisper",
+      "ratio": 0.5,
+      "fade": 5,
+      "level": 0.15
+    },
+    {
+      "at": "0:28",
+      "groups": "B",
+      "stop": "whisper",
+      "ratio": 0.9,
+      "fade": 5,
+      "level": 0.3
+    },
+    {
+      "at": "0:30",
+      "groups": "B",
+      "stop": "Whistle-L",
+      "fade": 6,
+      "level": 0.4
+    },
+    {
+      "at": "0:30",
+      "groups": "D",
+      "play": "BebeSound",
+      "ratio": 0.3,
+      "fade": 2,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "0:42",
+      "groups": "C",
+      "play": "whisper",
+      "ratio": 1.11,
+      "fade": 5,
+      "level": 0.35
+    },
+    {
+      "at": "0:40",
+      "groups": "E",
+      "play": "TextureNoise",
+      "fade": 7,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "0:50",
+      "groups": "A",
+      "play": "Whistle-L",
+      "fade": 2,
+      "level": 0.5
+    },
+    {
+      "at": "1:00",
+      "groups": "E",
+      "stop": "whisper",
+      "fade": 10,
+      "level": 0.25
+    },
+    {
+      "at": "1:10",
+      "groups": "C",
+      "play": "Whistle-B",
+      "fade": 2,
+      "level": 0.1,
+      "loop": false
+    },
+    {
+      "at": "1:10",
+      "groups": "C",
+      "stop": "whisper",
+      "fade": 5,
+      "level": 0.35
+    },
+    {
+      "at": "1:15",
+      "groups": "B",
+      "play": "Whistle-B",
+      "ratio": 0.91,
+      "fade": 2,
+      "level": 0.2,
+      "loop": false
+    },
+    {
+      "at": "1:17",
+      "groups": "D",
+      "play": "Whistle-B",
+      "fade": 1,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "1:20",
+      "groups": "A",
+      "stop": "Whistle-L",
+      "fade": 6,
+      "level": 0.5
+    },
+    {
+      "at": "1:25",
+      "groups": "B",
+      "play": "Whistle-B",
+      "ratio": 0.91,
+      "fade": 2,
+      "level": 0.2,
+      "loop": false
+    },
+    {
+      "at": "1:27",
+      "groups": "D",
+      "play": "Whistle-B",
+      "fade": 1,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "1:30",
+      "groups": "C",
+      "play": "Whistle-B",
+      "fade": 2,
+      "level": 0.5,
+      "loop": false
+    },
+    {
+      "at": "1:31",
+      "groups": "E",
+      "play": "Otamatone-S",
+      "fade": 1,
+      "level": 0.4,
+      "loop": false
+    },
+    {
+      "at": "1:35",
+      "groups": "B",
+      "play": "Whistle-B",
+      "ratio": 1.09,
+      "fade": 2,
+      "level": 0.2,
+      "loop": false
+    },
+    {
+      "at": "1:35",
+      "groups": "E",
+      "play": "TextureNoise",
+      "fade": 3,
+      "level": 0.2,
+      "loop": false
+    },
+    {
+      "at": "1:40",
+      "groups": "A",
+      "play": "Otamatone-S",
+      "fade": 1,
+      "level": 0.6
+    },
+    {
+      "at": "1:42",
+      "groups": "D",
+      "play": "Whistle-B",
+      "fade": 1,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "1:45",
+      "groups": "C",
+      "play": "Otamatone-Waa",
+      "fade": 1,
+      "level": 0.6,
+      "loop": false
+    },
+    {
+      "at": "1:48",
+      "groups": "D",
+      "play": "Otamatone-yay",
+      "ratio": 1,
+      "fade": 0,
+      "level": 0.4,
+      "loop": false
+    },
+    {
+      "at": "1:49",
+      "groups": "A",
+      "stop": "Otamatone-S",
+      "fade": 2,
+      "level": 0.5
+    },
+    {
+      "at": "1:52",
+      "groups": "C",
+      "play": "Otamatone-M",
+      "fade": 1,
+      "level": 0.9,
+      "loop": false
+    },
+    {
+      "at": "1:52",
+      "groups": "A",
+      "play": "Otamatone-L",
+      "fade": 1,
+      "level": 0.9,
+      "loop": false
+    },
+    {
+      "at": "2:10",
+      "groups": "B",
+      "play": "TRP-BipBip",
+      "fade": 4,
+      "level": 0.9,
+      "loop": false
+    },
+    {
+      "at": "2:20",
+      "groups": "D",
+      "play": "Otamatone-Waa",
+      "ratio": 0.6,
+      "fade": 1,
+      "level": 0.6,
+      "loop": false
+    },
+    {
+      "at": "2:26",
+      "groups": "C",
+      "play": "phone",
+      "fade": 1,
+      "level": 0.1,
+      "loop": false
+    },
+    {
+      "at": "2:32",
+      "groups": "E",
+      "play": "phone",
+      "fade": 0,
+      "level": 0.7
+    },
+    {
+      "at": "2:40",
+      "groups": "D",
+      "play": "phone",
+      "fade": 0,
+      "level": 0.5
+    },
+    {
+      "at": "2:42",
+      "groups": "B",
+      "play": "TRP-BipBip",
+      "fade": 8,
+      "level": 0.4,
+      "loop": false
+    },
+    {
+      "at": "2:52",
+      "groups": "ABCDE",
+      "stop": "all",
+      "fade": 0
+    },
+    {
+      "at": "2:54",
+      "groups": "B",
+      "play": "yo",
+      "ratio": 0.05,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "2:54.5",
+      "groups": "D",
+      "play": "yo",
+      "ratio": 0.15,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "2:55",
+      "groups": "D",
+      "play": "RoboWants2Move",
+      "ratio": 1.1,
+      "fade": 1,
+      "level": 0.9
+    },
+    {
+      "at": "2:56",
+      "groups": "A",
+      "play": "yo",
+      "ratio": 0.2,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "2:56.5",
+      "groups": "B",
+      "play": "yo",
+      "ratio": 2.1,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "2:56.7",
+      "groups": "E",
+      "play": "yo",
+      "ratio": 2.1,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "2:57",
+      "groups": "E",
+      "play": "Otamatone-yay",
+      "ratio": 0.3,
+      "fade": 0,
+      "level": 0.4,
+      "loop": false
+    },
+    {
+      "at": "2:58",
+      "groups": "D",
+      "play": "yo",
+      "ratio": 1,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "2:58",
+      "groups": "A",
+      "play": "yo",
+      "ratio": 0.15,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "3:00",
+      "groups": "E",
+      "play": "whisper",
+      "ratio": 0.3,
+      "fade": 1,
+      "level": 0.4,
+      "loop": false
+    },
+    {
+      "at": "3:05",
+      "groups": "C",
+      "play": "yo",
+      "ratio": 0.1,
+      "level": 0.7,
+      "loop": false
+    },
+    {
+      "at": "3:06",
+      "groups": "B",
+      "play": "whisper",
+      "ratio": 1.1,
+      "fade": 1,
+      "level": 0.6,
+      "loop": false
+    },
+    {
+      "at": "3:15",
+      "groups": "E",
+      "play": "TomyJoSpeak",
+      "ratio": 1.01,
+      "fade": 4,
+      "loop": false
+    },
+    {
+      "at": "3:17",
+      "groups": "D",
+      "stop": "RoboWants2Move",
+      "ratio": 1,
+      "fade": 10,
+      "level": 0.9
+    },
+    {
+      "at": "3:30",
+      "groups": "A",
+      "play": "singing-1",
+      "ratio": 1.001,
+      "level": 0.9,
+      "fade": 5
+    },
+    {
+      "at": "3:30",
+      "groups": "A",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "3:33",
+      "groups": "C",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "3:39",
+      "groups": "D",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "3:40",
+      "groups": "B",
+      "play": "singing-2",
+      "ratio": 1.01,
+      "level": 0.9,
+      "fade": 6
+    },
+    {
+      "at": "3:42",
+      "groups": "B",
+      "play": "clicks",
+      "ratio": 0.99,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "3:48",
+      "groups": "D",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "3:50",
+      "groups": "C",
+      "play": "singing-3",
+      "ratio": 1.005,
+      "level": 0.9,
+      "fade": 1
+    },
+    {
+      "at": "3:51",
+      "groups": "C",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "3:57",
+      "groups": "B",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "4:00",
+      "groups": "D",
+      "play": "singing-4",
+      "ratio": 1.001,
+      "level": 0.9,
+      "fade": 4
+    },
+    {
+      "at": "4:00",
+      "groups": "C",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "4:06",
+      "groups": "B",
+      "play": "clicks",
+      "ratio": 0.8,
+      "loop": false,
+      "level": 0.35
+    },
+    {
+      "at": "4:09",
+      "groups": "A",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.25
+    },
+    {
+      "at": "4:15",
+      "groups": "C",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.25
+    },
+    {
+      "at": "4:18",
+      "groups": "D",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.15
+    },
+    {
+      "at": "4:21",
+      "groups": "B",
+      "play": "clicks",
+      "ratio": 0.7,
+      "loop": false,
+      "level": 0.15
+    },
+    {
+      "at": "4:23",
+      "groups": "E",
+      "play": "singing-1",
+      "ratio": 1.5,
+      "level": 0.4,
+      "fade": 5
+    },
+    {
+      "at": "4:27",
+      "groups": "C",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.15
+    },
+    {
+      "at": "4:30",
+      "groups": "D",
+      "play": "clicks",
+      "ratio": 0.9,
+      "loop": false,
+      "level": 0.15
+    },
+    {
+      "at": "4:42",
+      "groups": "D",
+      "stop": "singing-4",
+      "ratio": 1.001,
+      "fade": 10,
+      "level": 0.9
+    },
+    {
+      "at": "4:42",
+      "groups": "B",
+      "stop": "singing-2",
+      "ratio": 1.01,
+      "fade": 10,
+      "level": 0.9
+    },
+    {
+      "at": "4:42",
+      "groups": "E",
+      "stop": "singing-1",
+      "ratio": 1.5,
+      "level": 0.4,
+      "fade": 5
+    },
+    {
+      "at": "4:45",
+      "groups": "D",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.05
+    },
+    {
+      "at": "4:45",
+      "groups": "A",
+      "stop": "singing-1",
+      "ratio": 1.001,
+      "fade": 10,
+      "level": 0.9
+    },
+    {
+      "at": "4:51",
+      "groups": "C",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.05
+    },
+    {
+      "at": "4:54",
+      "groups": "D",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.05
+    },
+    {
+      "at": "4:57",
+      "groups": "A",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.05
+    },
+    {
+      "at": "4:57",
+      "groups": "C",
+      "stop": "singing-3",
+      "ratio": 1.005,
+      "fade": 10,
+      "level": 0.9
+    },
+    {
+      "at": "5:00",
+      "groups": "C",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.05
+    },
+    {
+      "at": "5:00",
+      "groups": "A",
+      "play": "RChants-S"
+    },
+    {
+      "at": "5:00",
+      "groups": "C",
+      "play": "RChants-S",
+      "fade": 3,
+      "level": 0.8
+    },
+    {
+      "at": "5:00",
+      "groups": "B",
+      "play": "whisper",
+      "fade": 1,
+      "level": 0.4,
+      "loop": false
+    },
+    {
+      "at": "5:03",
+      "groups": "B",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.05
+    },
+    {
+      "at": "5:06",
+      "groups": "D",
+      "play": "clicks",
+      "loop": false,
+      "level": 0.1
+    },
+    {
+      "at": "5:06",
+      "groups": "B",
+      "play": "TextureGlitch",
+      "ratio": 1,
+      "fade": 4,
+      "level": 0.6,
+      "loop": false
+    },
+    {
+      "at": "5:10",
+      "groups": "AC",
+      "spread": "0.40",
+      "glide": 5
+    },
+    {
+      "at": "5:16",
+      "groups": "E",
+      "play": "BebeSound",
+      "ratio": 1,
+      "fade": 1,
+      "level": 0.8,
+      "loop": false
+    },
+    {
+      "at": "5:22",
+      "groups": "D",
+      "play": "whisper",
+      "fade": 1,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "5:25",
+      "groups": "AC",
+      "spread": "1.00",
+      "glide": 5
+    },
+    {
+      "at": "5:25",
+      "groups": "A",
+      "stop": "RChants-S",
+      "fade": 10
+    },
+    {
+      "at": "5:25",
+      "groups": "C",
+      "stop": "RChants-S",
+      "fade": 10,
+      "level": 0.8
+    },
+    {
+      "at": "5:30",
+      "groups": "D",
+      "play": "RChants-E",
+      "fade": 1,
+      "loop": false
+    },
+    {
+      "at": "5:37",
+      "groups": "E",
+      "play": "TextureNoise",
+      "fade": 7,
+      "level": 0.2,
+      "loop": false
+    },
+    {
+      "at": "6:00",
+      "groups": "C",
+      "play": "singing-3",
+      "fade": 2,
+      "level": 0.4
+    },
+    {
+      "at": "6:10",
+      "groups": "B",
+      "play": "TRP-all",
+      "ratio": 1,
+      "loop": false
+    },
+    {
+      "at": "6:12",
+      "groups": "C",
+      "stop": "singing-3",
+      "fade": 5,
+      "level": 0.4
+    },
+    {
+      "at": "6:24",
+      "groups": "A",
+      "play": "Otamatone-L",
+      "ratio": 0.78,
+      "fade": 1,
+      "level": 0.32,
+      "loop": false
+    },
+    {
+      "at": "7:00",
+      "groups": "C",
+      "play": "TomyJoSpeak",
+      "ratio": 0.9,
+      "fade": 4,
+      "level": 0.55
+    },
+    {
+      "at": "7:08",
+      "groups": "E",
+      "play": "Otamatone-Waa",
+      "ratio": 0.72,
+      "fade": 1,
+      "level": 0.3,
+      "loop": false
+    },
+    {
+      "at": "7:20",
+      "groups": "D",
+      "play": "Otamatone-S",
+      "ratio": 1.08,
+      "fade": 1,
+      "level": 0.05,
+      "loop": false
+    },
+    {
+      "at": "7:37.5",
+      "groups": "A",
+      "play": "TRP-mid",
+      "ratio": 1,
+      "loop": false
+    },
+    {
+      "at": "7:37.5",
+      "groups": "E",
+      "play": "TRP-mid",
+      "fade": 3,
+      "ratio": 0.8,
+      "level": 0.4
+    },
+    {
+      "at": "7:37.5",
+      "groups": "C",
+      "play": "TRP-mid",
+      "fade": 90,
+      "ratio": 0.73,
+      "level": 0.4
+    },
+    {
+      "at": "7:50",
+      "groups": "D",
+      "play": "TextureGlitch",
+      "ratio": 1.01,
+      "fade": 4,
+      "level": 0.5,
+      "loop": false
+    },
+    {
+      "at": "8:03.5",
+      "groups": "E",
+      "stop": "TRP-mid",
+      "fade": 10,
+      "ratio": 0.8,
+      "level": 0.4
+    },
+    {
+      "at": "8:05",
+      "groups": "C",
+      "stop": "TomyJoSpeak",
+      "ratio": 0.9,
+      "fade": 20,
+      "level": 0.5
+    },
+    {
+      "at": "8:42",
+      "groups": "E",
+      "play": "Otamatone-S",
+      "ratio": 1.35,
+      "fade": 1,
+      "level": 0.22,
+      "loop": false
+    },
+    {
+      "at": "8:45",
+      "groups": "D",
+      "play": "TRP-BipBip",
+      "fade": 3,
+      "level": 0.5,
+      "loop": false
+    },
+    {
+      "at": "9:12",
+      "groups": "C",
+      "stop": "TRP-mid",
+      "fade": 8,
+      "ratio": 0.73,
+      "level": 0.4
+    },
+    {
+      "at": "9:25",
+      "groups": "D",
+      "play": "TRP-BipBip",
+      "fade": 3,
+      "level": 0.5,
+      "loop": false,
+      "ratio": 0.8
+    },
+    {
+      "at": "9:40",
+      "groups": "E",
+      "play": "RoboWants2Move",
+      "ratio": 1.12,
+      "fade": 40,
+      "level": 0.53
+    },
+    {
+      "at": "10:00",
+      "groups": "A",
+      "play": "Otamatone-Waa",
+      "ratio": 1.07,
+      "fade": 1,
+      "level": 0.28,
+      "loop": false
+    },
+    {
+      "at": "10:00",
+      "groups": "E",
+      "play": "Otamatone-S",
+      "ratio": 0.76,
+      "fade": 1,
+      "level": 0.23,
+      "loop": false
+    },
+    {
+      "at": "10:07",
+      "groups": "C",
+      "play": "TRP-end",
+      "ratio": 1,
+      "fade": 4
+    },
+    {
+      "at": "10:23",
+      "groups": "D",
+      "play": "TRP-end",
+      "ratio": 1,
+      "fade": 4,
+      "level": 0.5
+    },
+    {
+      "at": "10:30",
+      "groups": "B",
+      "play": "Otamatone-S",
+      "ratio": 1.4,
+      "fade": 1,
+      "level": 0.22,
+      "loop": false
+    },
+    {
+      "at": "10:50",
+      "groups": "E",
+      "play": "Otamatone-yay",
+      "ratio": 0.8,
+      "fade": 4,
+      "level": 0.2
+    },
+    {
+      "at": "11:05",
+      "groups": "ABCDE",
+      "stop": "all",
+      "fade": 10
+    }
+  ],
+  "end": "11:20"
 }

@@ -1,6 +1,7 @@
-# Machine of the City: full credits
-
-**Jana & Yann** || CART 346 OSaD | final composition, 10 minutes, 120 BPM, D minor | v6
+# Machine of the City || CART 346 OSaD | final composition, 10 minutes, 120 BPM, D minor | v6
+**Group:** Jan & Jana
+**Theme:** Machine of the city
+**Members:** Jan Kruplewics, Jana Ammar
 
 *All sections of this report were drafted by Jana Ammar & Yann Kruplewics and their notes, then summarised and structured by Anthropic’s Claude. Generative AI was used to assist with organization, grammar, clarity, and structure. All content was reviewed and verified by the author(s).*
 
